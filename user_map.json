@@ -1,0 +1,282 @@
+{
+    "1": {
+        "openai_file_id": "file-3GR44HP2X54FmLzh5aQtSN",
+        "name": "Alex Nguyen",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Alex Nguyen - Southern Coast University\r\nFinal-year Data Science student. Data Analyst Intern at BlueWave Analytics, Committee Member at DSAIS. Hands-on experience in ML and analytics.\r\nEducation\r\n- Bachelor of Science (Data Science) at Southern Coast University, 2023\u20132025 \u2014 final year undergraduate focused on machine learning, statistics, and applied data projects\r\nExperience\r\n- Data Analyst Intern at BlueWave Analytics over summer 2024 working on dashboards, data cleaning, and basic predictive models\r\n- Committee Member at Data Science & AI Society helping run workshops and industry events\r\n- Casual Barista at Coastal Brew Caf\u00e9 during semester breaks\r\nUniversity Subjects\r\n- COMP3001 Machine Learning\r\n- MATH3002 Applied Statistical Models\r\n- COMP2002 Database Systems\r\n- COMP2004 Data Processing Systems\r\n- MATH2001 Probability Models\r\n- MATH2002 Statistics & Inference\r\n- COMP1001 Programming Fundamentals\r\n- BUS1004 Business Analytics\r\nLanguages\r\n- English (native)\r\n- Vietnamese (conversational)\r\nSkills\r\n- Python, SQL, pandas\r\n- Machine learning basics\r\n- Data visualisation (Tableau, matplotlib)\r\n- Git, Linux\r\nProjects\r\n- Built a machine learning model to predict student engagement using survey data\r\n- HackAUT 2024 project: full-stack web app for event discovery\r\nCertifications\r\n- Responsible Service of Alcohol (RSA)\r\nHobbies\r\n- Running\r\n- Coffee brewing\r\n- Following tech podcasts\r\n"
+    },
+    "2": {
+        "openai_file_id": "file-U6gKgRKuTVywizAQXHqZdR",
+        "name": "Maya Patel",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Maya Patel - Southern Coast University\r\nPenultimate Commerce (Finance/Economics) student. Finance Subcommittee at FIS, Part-time Sales at Uniqlo. Interested in consulting and investment analysis.\r\nEducation\r\n- Penultimate year Bachelor of Commerce student at SCU majoring in Finance and Economics, expected graduation 2026\r\n- Completed VCE at Glenhaven Secondary College, Class of 2022\r\nExperience\r\n- Finance Subcommittee member at Finance & Investment Society supporting stock pitch nights and sponsor outreach\r\n- Part-time Sales Assistant at Uniqlo since 2023\r\n- Case Competition participant representing SCU in inter-university consulting challenges\r\nUniversity Subjects\r\n- BUS3001 Investments\r\n- BUS2001 Corporate Finance\r\n- BUS2002 Econometrics\r\n- BUS1002 Microeconomics\r\n- BUS1003 Macroeconomics\r\n- BUS1001 Accounting Fundamentals\r\n- ACTL2001 Financial Mathematics\r\n- MATH1004 Probability & Data\r\nLanguages\r\n- English (native)\r\n- Hindi (fluent)\r\nSkills\r\n- Financial modelling\r\n- Excel and PowerPoint\r\n- Equity research basics\r\n- Case interview prep\r\nSocials\r\n- LinkedIn: linkedin.com/in/mayapatel\r\n- Instagram: @maya.patel\r\nHonors and Awards\r\n- Top 10% in BUS2001 Corporate Finance\r\n- Finalist, SCU Inter-University Case Competition\r\nHobbies\r\n- Pilates\r\n- Reading finance newsletters\r\n"
+    },
+    "3": {
+        "openai_file_id": "file-2iE4G8kPhpJp7EkhKCBJCD",
+        "name": "Liam O\u2019Connor",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Liam O\u2019Connor - Southern Coast University\r\nSecond-year Mechanical Engineering student. Team member in Formula SAE team. Interested in mechanical systems and applied engineering.\r\nEducation\r\n- 2nd year Bachelor of Engineering (Mechanical) at Southern Coast University, started in 2024, planning to graduate in 2026\r\nExperience\r\n- Team member in Formula SAE working on chassis design\r\n- Casual Crew Member at McDonald\u2019s while studying\r\n- Internship at MidCoast Engineering (mid-sized firm) over summer\r\nUniversity Subjects\r\n- ENGR2001 Engineering Mathematics\r\n- MCEN2001 Mechanics\r\n- ENGR1001 Engineering Design & Ethics\r\n- ENGR1002 Engineering Modelling\r\n- PHYS1001 Physics for Engineers\r\n- COMP1001 Programming Fundamentals\r\n- MATH1001 Calculus A\r\nProjects\r\n- Student team project designing a small-scale mechanical system\r\nHobbies\r\n- Surfing\r\n- Gym\r\n- Watching motorsport\r\n"
+    },
+    "4": {
+        "openai_file_id": "file-6LE6zdVvXTCExy1gfNnVch",
+        "name": "Daniel Wong",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Daniel Wong - Southern Coast University\r\nSecond-year Computer Science student. Software Subcommittee at Computing Society, IT Support Assistant. Interested in backend development.\r\nEducation\r\n- Bachelor of Science majoring in Computer Science at Southern Coast University, started in 2024, expected to graduate 2026\r\nExperience\r\n- Software Subcommittee member at Computing Society helping organise coding workshops\r\n- Casual IT Support Assistant for a local business\r\n- Tutor for COMP1001 Programming Fundamentals\r\nUniversity Subjects\r\n- COMP2001 Algorithms & Data Structures\r\n- COMP2002 Database Systems\r\n- COMP1001 Programming Fundamentals\r\n- COMP1002 Discrete Structures\r\n- MATH1003 Linear Algebra\r\nSkills\r\n- Java, Python\r\n- SQL\r\n- Git\r\n- Basic system design\r\n"
+    },
+    "5": {
+        "openai_file_id": "file-MCTisGvTqPyqvCZ9FdBoYX",
+        "name": "Sofia Martinez",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Sofia Martinez - Southern Coast University\r\nFinal-year Environmental Engineering student. Sustainability Officer at SCAS, Research Assistant. Focused on climate action and environmental solutions.\r\nEducation\r\n- Bachelor of Engineering (Environmental) at Southern Coast University, 2023\u20132025\r\nExperience\r\n- Sustainability Officer at Sustainability & Climate Action Society\r\n- Undergraduate Research Assistant on a water management project\r\n- Intern at TerraGreen Consulting (environmental consultancy)\r\nUniversity Subjects\r\n- ENEN30002 Intro to Sustainable Water Management\r\n- ENEN30003 Environmental Systems Modelling & Design\r\n- CVEN2001 Infrastructure Systems\r\n- ENEN2001 Earth & Environmental Systems\r\n- ENGR3001 Engineering Risk & Sustainability\r\nSkills\r\n- Environmental impact assessment\r\n- Report writing\r\n- MATLAB\r\n- Stakeholder communication\r\nCertifications\r\n- White Card\r\nHobbies\r\n- Hiking\r\n- Beach clean-ups\r\n"
+    },
+    "6": {
+        "openai_file_id": "file-1E6N6JZuxZhijmEaKdxCcG",
+        "name": "Daniel Wu",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Daniel Wu - Southern Coast University\r\nFinal-year Computer Science student. SWE Intern at fintech startup 'CryptoFlow', Events Officer at CompSoc. Experience building internal tools.\r\nEducation\r\n- Bachelor of Science majoring in Computer Science at Southern Coast University, 2023\u20132025\r\nExperience\r\n- Software Engineering Intern at CryptoFlow (fintech startup) working on internal tools\r\n- Events Officer at Computing Society\r\n- Part-time tutor at CodeCamp Academy\r\nUniversity Subjects\r\n- COMP3003 Distributed Systems\r\n- COMP3001 Machine Learning\r\n- COMP2001 Algorithms & Data Structures\r\n- COMP2002 Database Systems\r\n- COMP1001 Programming Fundamentals\r\nSkills\r\n- Java\r\n- Python\r\n- SQL\r\n- REST APIs\r\nHobbies\r\n- Hackathons\r\n- Reading tech blogs\r\n"
+    },
+    "7": {
+        "openai_file_id": "file-ADyqimDkdTeVbjqShhMhx7",
+        "name": "Carmen Martinez",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Carmen Martinez - Southern Coast University\r\nSecond-year International Relations student. General Member at ISA and Arts & Media Society. Interested in global politics and diplomacy.\r\nEducation\r\n- Bachelor of Arts majoring in International Relations at Southern Coast University, commenced 2024\r\nExperience\r\n- General Member at International Students\u2019 Association\r\n- Contributor to Arts & Media Society blog\r\nUniversity Subjects\r\n- INTR2001 Global Politics\r\n- POLS1001 Introduction to Politics\r\n- HIST1003 World History\r\nLanguages\r\n- English (fluent)\r\n- Spanish (native)\r\n"
+    },
+    "8": {
+        "openai_file_id": "file-NxUHhmZoUucm3BkouDYrR1",
+        "name": "Ben Carter",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Ben Carter - Southern Coast University\r\nThird-year Civil Engineering student. Vacation work at 'Bridges & Co' (mid-sized firm). Focused on practical experience and industry exposure.\r\nEducation\r\n- Bachelor of Engineering (Civil) at Southern Coast University, expected graduation 2026\r\nExperience\r\n- Vacation work at Bridges & Co assisting with site inspections and CAD drafting\r\n- Member of Engineering Society\r\nUniversity Subjects\r\n- ENGR2001 Engineering Mathematics\r\n- CIVL2001 Structural Analysis\r\n- ENGR1001 Engineering Design & Ethics\r\nCertifications\r\n- White Card\r\nHobbies\r\n- Fishing\r\n"
+    },
+    "9": {
+        "openai_file_id": "file-4XhkBrgZLG8GwriQsAopmq",
+        "name": "Hannah Lee",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Hannah Lee - Southern Coast University\r\nSecond-year Commerce student. Marketing Subcommittee at BizSoc, Social Media Assistant. Interested in digital strategy and brand communication.\r\nEducation\r\n- Bachelor of Commerce at Southern Coast University, started 2023\r\nExperience\r\n- Marketing Subcommittee member at Business Society\r\n- Casual Social Media Assistant for 'UrbanBloom' (online plant store)\r\n- General Member at Consulting & Strategy Society\r\nUniversity Subjects\r\n- BUS2004 Marketing Principles\r\n- BUS3004 Digital Marketing\r\n- BUS1003 Macroeconomics\r\nSkills\r\n- Social media analytics\r\n- Canva\r\n- Basic copywriting\r\n"
+    },
+    "10": {
+        "openai_file_id": "file-BhQdkaZsML8JrXMLVeQyw9",
+        "name": "Omar Hassan",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Omar Hassan - Southern Coast University\r\nFirst-year Commerce student. First-Year Rep at EconSoc. Exploring economics and public policy.\r\nEducation\r\n- Bachelor of Commerce majoring in Economics at Southern Coast University, commenced 2025\r\nExperience\r\n- First-Year Representative at Economics Society\r\nUniversity Subjects\r\n- BUS1002 Microeconomics\r\n- BUS1003 Macroeconomics\r\n"
+    },
+    "11": {
+        "openai_file_id": "file-E1g8WtAJJvMgtKMhEsHbJ8",
+        "name": "Emily Zhao",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Emily Zhao - Southern Coast University\r\nThird-year Finance student. Analyst at SCU Student Investment Fund. Strong interest in quantitative analysis and financial modeling.\r\nEducation\r\n- Bachelor of Commerce majoring in Finance at Southern Coast University, expected graduation 2026\r\nExperience\r\n- Analyst at SCU Student Investment Fund\r\n- Internship at 'QuantEdge' (quantitative trading startup)\r\nUniversity Subjects\r\n- BUS3001 Investments\r\n- BUS2001 Corporate Finance\r\n- BUS2002 Econometrics\r\n- ACTL2001 Financial Mathematics\r\nSkills\r\n- Excel\r\n- Financial modelling\r\n- Python (basic)\r\nHobbies\r\n- Badminton\r\n- Stock market simulators\r\n"
+    },
+    "12": {
+        "openai_file_id": "file-NF5XfSbg32V6nXrWQz7FN2",
+        "name": "Marcus Hill",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Marcus Hill - Southern Coast University\r\nSecond-year Arts student. Contributor to SCU Student Magazine, involved in Arts & Media Society. Interested in creative writing and journalism.\r\nEducation\r\n- Bachelor of Arts at Southern Coast University, commenced 2024\r\nExperience\r\n- Contributor to the SCU Student Magazine\r\n- General Member at Arts & Media Society\r\nUniversity Subjects\r\n- MEDIA2001 Media & Society\r\n- WRIT1001 Introduction to Creative Writing\r\nHobbies\r\n- Photography\r\n- Writing short articles\r\n- Film club\r\n"
+    },
+    "13": {
+        "openai_file_id": "file-RcKgzNv1dW4QPzKS2kfpt6",
+        "name": "Aisha Khan",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Aisha Khan - Southern Coast University\r\nFinal-year Biomedical Science student. Lab Assistant at uni research lab. Dean's List 2024. Interested in postgraduate research.\r\nEducation\r\n- Bachelor of Biomedical Science at Southern Coast University, 2023\u20132025\r\nExperience\r\n- Laboratory assistant in a university research lab\r\n- Volunteer at Women in STEM events\r\nUniversity Subjects\r\n- BIOM3001 Molecular Biology\r\n- BIOM2002 Cell Biology\r\n- CHEM2001 Biochemistry\r\nHonors and Awards\r\n- Dean\u2019s List 2024\r\nHobbies\r\n- Painting\r\n- Science communication\r\n"
+    },
+    "14": {
+        "openai_file_id": "file-RDLWitXwgiAadm6nkxEzbR",
+        "name": "Jack Thompson",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Jack Thompson - Southern Coast University\r\nFirst-year Engineering student at SCU. Exploring different streams.\r\nEducation\r\n- Bachelor of Engineering at Southern Coast University, started 2025\r\nUniversity Subjects\r\n- ENGR1001 Engineering Design & Ethics\r\n- ENGR1002 Engineering Modelling\r\n- MATH1001 Calculus A\r\nHobbies\r\n- Gaming\r\n- Hiking\r\n"
+    },
+    "15": {
+        "openai_file_id": "file-6bTtnQfw1RmwZHxL8qJ3D9",
+        "name": "Leila Haddad",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Leila Haddad - Southern Coast University\r\nSecond-year Psychology student. General Committee Member at PsychSoc. Interested in mental health initiatives.\r\nEducation\r\n- Bachelor of Psychological Science at Southern Coast University, expected graduation 2027\r\nExperience\r\n- General Committee Member at Psychology Society\r\n- Volunteer peer supporter\r\nUniversity Subjects\r\n- PSYC2001 Cognitive Psychology\r\n- PSYC2002 Research Methods\r\nLanguages\r\n- English (fluent)\r\n- Arabic (conversational)\r\nHobbies\r\n- Baking\r\n- Meditation\r\n"
+    },
+    "16": {
+        "openai_file_id": "file-6x4wbgcE9tcLghNKv2J7Tk",
+        "name": "Nathan Reed",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Nathan Reed - Southern Coast University\r\nThird-year Economics student. Events Officer at EconSoc. Interested in policy analysis and public sector careers.\r\nEducation\r\n- Bachelor of Commerce majoring in Economics at Southern Coast University, expected graduation 2026\r\nExperience\r\n- Events Officer at Economics Society\r\n- Research intern at 'PolicyWise' (think tank)\r\nUniversity Subjects\r\n- BUS3002 Advanced Econometrics\r\n- BUS2002 Econometrics\r\n- BUS1003 Macroeconomics\r\nHobbies\r\n- Debate\r\n- Reading non-fiction\r\n"
+    },
+    "17": {
+        "openai_file_id": "file-CPujtNYJcuGsVfxwDCXmZn",
+        "name": "Priya Malhotra",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Priya Malhotra - Southern Coast University\r\nCommerce honours student. Research Assistant for finance honours supervisor. Focused on applied finance research.\r\nEducation\r\n- Bachelor of Commerce (Honours) at Southern Coast University, commenced 2025\r\nExperience\r\n- Research assistant for finance honours supervisor\r\n- Member of Quant & Trading Society\r\nUniversity Subjects\r\n- BUS4001 Honours Research Project\r\n- BUS3001 Investments\r\n- ACTL3001 Stochastic Modelling\r\n"
+    },
+    "18": {
+        "openai_file_id": "file-JiFnctVareYLRK9D2x68XW",
+        "name": "Lucas Ferreira",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Lucas Ferreira - Southern Coast University\r\nSecond-year IT student. Member of Robotics Club. Interested in computer networks and cybersecurity.\r\nEducation\r\n- Bachelor of Information Technology at Southern Coast University\r\nExperience\r\n- Member of Robotics Club\r\n- IT helpdesk at 'TechFix' (local repair shop)\r\nUniversity Subjects\r\n- COMP2006 Computer Networks\r\n- COMP1001 Programming Fundamentals\r\n- COMP1003 Discrete Mathematics\r\nSkills\r\n- Linux basics\r\n- Networking fundamentals\r\n"
+    },
+    "19": {
+        "openai_file_id": "file-YRc6GcoJN8K8AZvzZm4V5m",
+        "name": "Chloe Bennett",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Chloe Bennett - Southern Coast University\r\nFinal-year Marketing student. Marketing Director at BizSoc, Retail Assistant. Focused on branding and digital campaigns.\r\nEducation\r\n- Bachelor of Commerce majoring in Marketing at Southern Coast University, 2023\u20132025\r\nExperience\r\n- Marketing Director at Business Society\r\n- Casual Retail Assistant at Cotton On\r\n- Social media intern at 'BrandLift' (marketing agency)\r\nUniversity Subjects\r\n- BUS3005 Consumer Behaviour\r\n- BUS2004 Marketing Principles\r\n- BUS3004 Digital Marketing\r\n"
+    },
+    "20": {
+        "openai_file_id": "file-MB28kPND6hZufQ1Wgk7xhW",
+        "name": "Wei Chen",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Wei Chen - Southern Coast University\r\nPostgraduate Master of Data Analytics student. Graduate Analyst Intern at 'LogiSolve' (logistics company). Transitioning from engineering.\r\nEducation\r\n- Master of Data Analytics at Southern Coast University, commenced 2024\r\nExperience\r\n- Graduate Analyst Intern at LogiSolve\r\n- Member of DSAIS\r\nUniversity Subjects\r\n- DATA5001 Advanced Analytics\r\n- DATA5002 Machine Learning for Analytics\r\n- STAT5001 Statistical Computing\r\nHobbies\r\n- Cooking\r\n- Board games\r\n"
+    },
+    "21": {
+        "openai_file_id": "file-UPNUAZ56zeRbiKvWmcML32",
+        "name": "Oliver King",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Oliver King - Southern Coast University\r\nFirst-year Science student. General Member at DSAIS. Planning to major in Mathematics.\r\nEducation\r\n- Bachelor of Science at Southern Coast University, started 2025\r\nUniversity Subjects\r\n- MATH1001 Calculus A\r\n- MATH1002 Linear Algebra\r\n- COMP1001 Programming Fundamentals\r\nHobbies\r\n- Astronomy\r\n- Piano\r\n"
+    },
+    "22": {
+        "openai_file_id": "file-L6wTRHBbemSb3khsm97oY7",
+        "name": "Sara El-Masri",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Sara El-Masri - Southern Coast University\r\nThird-year Law/Commerce student. Vice President at LSS. Balancing coursework with leadership.\r\nEducation\r\n- Bachelor of Laws / Bachelor of Commerce at Southern Coast University, expected graduation 2027\r\nExperience\r\n- Vice President at Law Students\u2019 Society\r\n- Paralegal at 'Carter & Grey' (mid-sized law firm)\r\nUniversity Subjects\r\n- LAWS2001 Contract Law\r\n- LAWS2002 Torts\r\n- BUS2001 Corporate Finance\r\nHobbies\r\n- Mooting\r\n- Wine tasting\r\n"
+    },
+    "23": {
+        "openai_file_id": "file-GGxHBFMM7Nwu4RFbfGPvk1",
+        "name": "Tom\u00e1s Alvarez",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Tom\u00e1s Alvarez - Southern Coast University\r\nExchange student from Spain. Member of ISA and Consulting Society. Studying business at SCU for Semester 2, 2025.\r\nEducation\r\n- Bachelor of Business at Universidad de Madrid\r\n- Exchange student at Southern Coast University (Semester 2, 2025)\r\nUniversity Subjects\r\n- BUS3001 Investments\r\n- BUS2004 Marketing Principles\r\nLanguages\r\n- Spanish (native)\r\n- English (fluent)\r\nHobbies\r\n- Football\r\n- Language exchange\r\n"
+    },
+    "24": {
+        "openai_file_id": "file-FgLvHkBNruVe4yRCNqcNfi",
+        "name": "Megan Foster",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Megan Foster - Southern Coast University\r\nSecond-year Nursing student. Aged Care Assistant. Member of Psychology Society. Interested in community health.\r\nEducation\r\n- Bachelor of Nursing at Southern Coast University\r\nExperience\r\n- Aged Care Assistant at a residential care facility\r\n- General Member at Psychology Society\r\nUniversity Subjects\r\n- NURS2001 Clinical Practice\r\n- NURS2002 Health Assessment\r\nCertifications\r\n- Working With Children Check\r\nHobbies\r\n- Yoga\r\n- Cooking\r\n"
+    },
+    "25": {
+        "openai_file_id": "file-NXtcTKPXX34vFamQf1aDRL",
+        "name": "Aaron Patel",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Aaron Patel - Southern Coast University\r\nFinal-year Physics student. Member of Competitive Programming Club. Interested in research and theoretical physics.\r\nEducation\r\n- Bachelor of Science majoring in Physics at Southern Coast University, 2023\u20132025\r\nExperience\r\n- Member of Competitive Programming Club\r\n- Research assistant in quantum computing lab\r\nProjects\r\n- Simulated quantum algorithms for optimization problems using Qiskit\r\nUniversity Subjects\r\n- PHYS3001 Quantum Mechanics\r\n- PHYS3002 Electromagnetism\r\n- MATH2001 Probability Models\r\n"
+    },
+    "26": {
+        "openai_file_id": "file-PhcaJYWnGCGAkH2VYwNyo3",
+        "name": "Isabella Romano",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Isabella Romano - Southern Coast University\r\nThird-year Architecture student. Studio Representative. Member of SCAS. Interested in sustainable design.\r\nEducation\r\n- Bachelor of Architecture at Southern Coast University, expected graduation 2026\r\nExperience\r\n- Studio Representative for Architecture Student Cohort\r\n- Intern at 'EcoDesign Studios'\r\nUniversity Subjects\r\n- ARCH3001 Architectural Design Studio\r\n- ARCH2002 History & Theory of Architecture\r\n- ARCH2003 Environmental Design Systems\r\nSkills\r\n- AutoCAD\r\n- Rhino\r\n- Adobe InDesign\r\nHobbies\r\n- Sketching\r\n- Visiting galleries\r\n"
+    },
+    "27": {
+        "openai_file_id": "file-VJPzZUrSqYaj8V97KYqqVZ",
+        "name": "Ethan Brooks",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Ethan Brooks - Southern Coast University\r\nSecond-year Electrical Engineering student. Electronics Team Member in EngSoc. Interested in control systems and applied electronics.\r\nEducation\r\n- Bachelor of Engineering (Electrical) at Southern Coast University, commenced 2024\r\nExperience\r\n- Electronics Team Member in Engineering Society\r\n- Intern at 'PowerGrid Solutions' (energy tech firm)\r\nUniversity Subjects\r\n- ELEC2001 Circuit Analysis\r\n- ELEC2002 Signals & Systems\r\n- ENGR2001 Engineering Mathematics\r\nProjects\r\n- Team project developing a basic motor control system\r\nHobbies\r\n- Gaming\r\n- Electronics tinkering\r\n"
+    },
+    "28": {
+        "openai_file_id": "file-FmmYMDRmP62rQJfawKh2oA",
+        "name": "Noah Lim",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Noah Lim - Southern Coast University\r\nFinal-year Information Systems student. Business Systems Intern at 'ConsultPlus', GenCom at Tech & Business Society. Bridging business and tech.\r\nEducation\r\n- Bachelor of Information Systems at Southern Coast University, 2023\u20132025\r\nExperience\r\n- Business Systems Intern at ConsultPlus (mid-sized consulting firm)\r\n- General Committee Member at Tech & Business Society\r\n- IT Project Lead for the University Music Club\r\nUniversity Subjects\r\n- INFO3001 Enterprise Systems\r\n- INFO2002 Systems Analysis & Design\r\n- COMP2002 Database Systems\r\nSkills\r\n- SQL\r\n- Requirements documentation\r\n- Process modelling\r\nProjects\r\n- Streamlined the ticketing system for the SCU Music Festival\r\nHobbies\r\n- Vinyl collecting\r\n- Guitar\r\n"
+    },
+    "29": {
+        "openai_file_id": "file-9Dzi6QNFWQXQixbKCjryn8",
+        "name": "Zara Mahmood",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Zara Mahmood - Southern Coast University\r\nSecond-year Health Sciences student. Volunteer at health outreach events. Member of ISA. Interested in public health.\r\nEducation\r\n- Bachelor of Health Sciences at Southern Coast University, expected graduation 2027\r\nExperience\r\n- Volunteer at local community health outreach events\r\n- General Member at International Students\u2019 Association\r\nUniversity Subjects\r\n- HLTH2001 Public Health Foundations\r\n- HLTH2002 Epidemiology\r\n- STAT1001 Introductory Statistics\r\nLanguages\r\n- English (fluent)\r\n- Urdu (conversational)\r\nHobbies\r\n- Community gardening\r\n- Documentary watching\r\n"
+    },
+    "30": {
+        "openai_file_id": "file-6VxZ3XKHxCSnzsZRh47R7k",
+        "name": "Patrick Doyle",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Patrick Doyle - Southern Coast University\r\nThird-year Accounting student. Treasurer at Commerce Society, Accounts Assistant at 'LedgerRight'. Experience in financial reporting.\r\nEducation\r\n- Bachelor of Commerce majoring in Accounting at Southern Coast University, expected graduation 2026\r\nExperience\r\n- Treasurer at Commerce Students\u2019 Society\r\n- Part-time Accounts Assistant at LedgerRight (small accounting firm)\r\nUniversity Subjects\r\n- BUS3003 Advanced Financial Accounting\r\n- BUS2003 Management Accounting\r\n- BUS1001 Accounting Fundamentals\r\nSkills\r\n- Financial reporting\r\n- Excel\r\n- Xero\r\n"
+    },
+    "31": {
+        "openai_file_id": "file-EcqcFQHJGJ38ypbwuXwQox",
+        "name": "Jasmine Tran",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Jasmine Tran - Southern Coast University\r\nSecond-year Computer Science student. Events Officer at CompSoc, SWE Intern at 'AppVantage'. Interested in full-stack development.\r\nEducation\r\n- Bachelor of Science majoring in Computer Science at Southern Coast University, commenced 2024, expected graduation 2027\r\nExperience\r\n- Events Officer at Computing Society coordinating technical workshops and networking events\r\n- Software Development Intern at AppVantage (local tech startup)\r\n- HackAUT 2024 participant\r\nUniversity Subjects\r\n- COMP2001 Algorithms & Data Structures\r\n- COMP2002 Database Systems\r\n- COMP1001 Programming Fundamentals\r\n- COMP1002 Discrete Structures\r\n- MATH1002 Linear Algebra\r\nSkills\r\n- JavaScript, React\r\n- Python\r\n- Git, GitHub\r\n- Agile methodologies\r\nProjects\r\n- Built a task management web app with authentication for a student group\r\nHobbies\r\n- Gaming\r\n- Attending tech meetups\r\n- Cooking\r\n- Member of the Badminton Club\r\n"
+    },
+    "32": {
+        "openai_file_id": "file-PpV6zyLVBuC9JV1R2hHPKS",
+        "name": "Ryan Mitchell",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Ryan Mitchell - Southern Coast University\r\nFinal-year Finance student. President of FIS, Summer Analyst at 'Crestfall Partners' (boutique IB). Interest in equity research.\r\nEducation\r\n- Bachelor of Commerce majoring in Finance at Southern Coast University, 2023\u20132025\r\nExperience\r\n- President of Finance & Investment Society\r\n- Summer Analyst at Crestfall Partners in equity research\r\n- Stock pitch competition winner\r\nUniversity Subjects\r\n- BUS3001 Investments\r\n- BUS2001 Corporate Finance\r\n- FINC3002 Derivatives & Risk\r\n- BUS2002 Econometrics\r\n- ACTL2001 Financial Mathematics\r\nSkills\r\n- Financial modelling and valuation\r\n- Bloomberg Terminal\r\n- Excel VBA\r\nProjects\r\n- Authored an equity research report on the renewable energy sector\r\nHonors and Awards\r\n- Winner, SCU Investment Challenge 2024\r\nHobbies\r\n- Tennis\r\n- Following financial markets\r\n- Whisky tasting club\r\n"
+    },
+    "33": {
+        "openai_file_id": "file-Tp9vpDbgS6757v6VLNC5fs",
+        "name": "Aaliyah Johnson",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Aaliyah Johnson - Southern Coast University\r\nThird-year Data Science student. Tech Director at DSAIS, ML Intern at 'HealthAI'. Passionate about AI in healthcare.\r\nEducation\r\n- Bachelor of Science majoring in Data Science at Southern Coast University, expected graduation 2026\r\nExperience\r\n- Technology Director at Data Science & AI Society\r\n- Machine Learning Intern at HealthAI (healthcare tech company)\r\n- Mentor for first-year students\r\n- Welfare Officer at Women in STEM\r\nUniversity Subjects\r\n- COMP3001 Machine Learning\r\n- DATA3002 Applied Data Science\r\n- STAT3002 Advanced Statistical Methods\r\n- COMP2004 Data Processing Systems\r\n- MATH2002 Statistics & Inference\r\nSkills\r\n- Python, R\r\n- TensorFlow, scikit-learn\r\n- SQL, NoSQL databases\r\n- Cloud platforms (AWS, GCP)\r\nProjects\r\n- Developed medical diagnosis prediction model using neural networks (capstone project)\r\nCertifications\r\n- AWS Certified Cloud Practitioner\r\nHobbies\r\n- Rock climbing\r\n- AI ethics discussions\r\n- Yoga\r\n"
+    },
+    "34": {
+        "openai_file_id": "file-PsWBfBV1w33j5rMf4bAwkS",
+        "name": "James Kowalski",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "James Kowalski - Southern Coast University\r\nSecond-year Mechanical Engineering student. Projects Lead at Robotics Club, Lab Assistant. Interested in automation and mechatronics.\r\nEducation\r\n- Bachelor of Engineering (Mechanical) at Southern Coast University, commenced 2024, expected graduation 2027\r\nExperience\r\n- Projects Lead at Robotics Club coordinating autonomous vehicle team\r\n- Engineering Lab Assistant\r\n- Intern at 'AutoTech Solutions'\r\nUniversity Subjects\r\n- MCEN2001 Mechanics\r\n- ELEC2001 Circuit Analysis\r\n- ENGR2001 Engineering Mathematics\r\n- ENGR1001 Engineering Design & Ethics\r\n- COMP1001 Programming Fundamentals\r\nSkills\r\n- CAD (SolidWorks, Fusion 360)\r\n- Arduino, Raspberry Pi\r\n- Python, C++\r\nProjects\r\n- Built autonomous line-following robot for national competition\r\nHobbies\r\n- Tinkering with electronics\r\n- Mountain biking\r\n- Chess\r\n- Member of the Film Society\r\n"
+    },
+    "35": {
+        "openai_file_id": "file-6H1afRdFTueWodHnQQjWkY",
+        "name": "Sophia Park",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Sophia Park - Southern Coast University\r\nFinal-year Commerce (Marketing) student. Marketing Director at BizSoc, Digital Marketing Coordinator at 'StyleCart'. Focused on growth marketing.\r\nEducation\r\n- Bachelor of Commerce majoring in Marketing at Southern Coast University, 2023\u20132025\r\nExperience\r\n- Marketing Director at Business Society\r\n- Digital Marketing Coordinator at StyleCart (e-commerce startup)\r\n- Freelance social media consultant\r\nUniversity Subjects\r\n- BUS3004 Digital Marketing\r\n- BUS3005 Consumer Behaviour\r\n- BUS2004 Marketing Principles\r\n- BUS2003 Management & Organisations\r\n- MEDIA2001 Media & Society\r\nSkills\r\n- Google Analytics, Meta Ads Manager\r\n- SEO and content marketing\r\n- Adobe Creative Suite\r\nCertifications\r\n- Google Analytics Certification\r\n"
+    },
+    "36": {
+        "openai_file_id": "file-EN8zLDXvz9paaHXRWggbfK",
+        "name": "David Nguyen",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "David Nguyen - Southern Coast University\r\nThird-year Actuarial Studies student. Analyst at SCU SIF, Actuarial Intern at 'Shield Insurance'. Strong quantitative and risk analysis skills.\r\nEducation\r\n- Bachelor of Commerce majoring in Actuarial Studies at Southern Coast University, expected graduation 2026\r\nExperience\r\n- Analyst at SCU Student Investment Fund\r\n- Actuarial Intern at Shield Insurance in pricing team\r\n- Tutor for ACTL2001\r\nUniversity Subjects\r\n- ACTL3001 Stochastic Modelling\r\n- ACTL2001 Financial Mathematics\r\n- BUS2002 Econometrics\r\n- STAT3002 Advanced Statistical Methods\r\n- BUS3001 Investments\r\nSkills\r\n- R, Python\r\n- Excel modelling\r\n- Statistical analysis\r\nCertifications\r\n- Completed Part I Actuarial exams (2 subjects)\r\nHonors and Awards\r\n- Dean's List 2024\r\nHobbies\r\n- Chess club\r\n- Quantitative finance podcasts\r\n- Swimming\r\n"
+    },
+    "37": {
+        "openai_file_id": "file-Bcdc7hasZ5MCXtEbdvq819",
+        "name": "Olivia Chen",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Olivia Chen - Southern Coast University\r\nSecond-year Psychology/Marketing student. Education Officer at PsychSoc, Content Creator. Interested in consumer psychology.\r\nEducation\r\n- Bachelor of Psychological Science / Bachelor of Commerce at Southern Coast University, commenced 2024, expected graduation 2028\r\nExperience\r\n- Education Officer at Psychology Society\r\n- Content Creator for mental health awareness\r\n- Research Assistant for consumer behaviour project\r\nUniversity Subjects\r\n- PSYC2001 Cognitive Psychology\r\n- PSYC2002 Research Methods\r\n- BUS2004 Marketing Principles\r\n- BUS3005 Consumer Behaviour\r\n- STAT2001 Statistical Modelling\r\nSkills\r\n- SPSS, R\r\n- Qualitative research methods\r\n- Content creation\r\nLanguages\r\n- English (native)\r\n- Mandarin (fluent)\r\nProjects\r\n- Conducted and presented research study on social media influence on Gen Z purchasing decisions\r\nHobbies\r\n- Painting\r\n- Journaling\r\n- Volunteering at mental health helpline\r\n- Member of the Dance Club\r\n"
+    },
+    "38": {
+        "openai_file_id": "file-47WHysfk1pgzpTjrt2MkHg",
+        "name": "Marcus Williams",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Marcus Williams - Southern Coast University\r\nFinal-year Computer Science student. President of CP Club, SWE Intern at 'CloudScale'. Competitive programming enthusiast.\r\nEducation\r\n- Bachelor of Science majoring in Computer Science at Southern Coast University, 2023\u20132025\r\nExperience\r\n- President of Competitive Programming Club\r\n- Software Engineer Intern at CloudScale (tech company)\r\n- ICPC regional participant\r\nUniversity Subjects\r\n- COMP3003 Distributed Systems\r\n- COMP3001 Machine Learning\r\n- COMP2001 Algorithms & Data Structures\r\n- COMP2002 Database Systems\r\n- MATH1002 Linear Algebra\r\nSkills\r\n- C++, Java, Python\r\n- Advanced algorithms\r\n- System design\r\nProjects\r\n- Built a distributed key-value store as a side project\r\nHonors and Awards\r\n- 1st place SCU Programming Competition 2024\r\n- ICPC regional finalist\r\nHobbies\r\n- Solving coding challenges\r\n- Strategy board games\r\n- Teaching coding to high school students\r\n"
+    },
+    "39": {
+        "openai_file_id": "file-UKXRVYynPo9TDs4x2rxB2s",
+        "name": "Emma Rodriguez",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Emma Rodriguez - Southern Coast University\r\nThird-year Civil Engineering student. Vice President at EngSoc, Structural Intern at 'StructWell'. Passionate about sustainable infrastructure.\r\nEducation\r\n- Bachelor of Engineering (Civil) at Southern Coast University, expected graduation 2026\r\nExperience\r\n- Vice President at Engineering Society\r\n- Structural Engineering Intern at StructWell (consultancy)\r\n- Volunteer with Engineers Without Borders\r\nUniversity Subjects\r\n- CIVL2001 Structural Analysis\r\n- ENGR3001 Engineering Risk & Sustainability\r\n- ENGR2001 Engineering Mathematics\r\n- ENGR1001 Engineering Design & Ethics\r\n- ENEN3001 Sustainable Water Systems\r\nSkills\r\n- AutoCAD, Revit\r\n- Structural analysis software\r\n- Project management basics\r\nProjects\r\n- Designed a sustainable pedestrian bridge for a student project competition\r\nCertifications\r\n- White Card\r\n- First Aid Certificate\r\nHobbies\r\n- Long-distance running\r\n- Traveling\r\n- Architecture photography\r\n- Member of the Latin Dance Society\r\n"
+    },
+    "40": {
+        "openai_file_id": "file-WYTxvUbe7eThKS8GoYfPhm",
+        "name": "Thomas Anderson",
+        "type": "user",
+        "university": "Southern Coast University\r",
+        "content": "Thomas Anderson - Southern Coast University\r\nFirst-year Engineering student. First-Year Rep at EngSoc, member of the Drone Racing Club. Exploring robotics and eager for hands-on project experience.\r\nEducation\r\n- Bachelor of Engineering at Southern Coast University, commenced 2025\r\nExperience\r\n- First-Year Representative at Engineering Society\r\n- Volunteer at university open days\r\n- Active member of the SCU Drone Racing Club\r\nUniversity Subjects\r\n- ENGR1001 Engineering Design & Ethics\r\n- ENGR1002 Engineering Modelling\r\n- MATH1001 Calculus A\r\n- PHYS1001 Physics for Engineers\r\n- COMP1001 Programming Fundamentals\r\nSkills\r\n- Basic Python programming\r\n- Engineering drawing\r\nProjects\r\n- Building a custom FPV drone for racing\r\nHobbies\r\n- Drone flying\r\n- PC building\r\n- Gaming"
+    }
+}
